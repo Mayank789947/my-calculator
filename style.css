@@ -29,7 +29,16 @@ main>h1 {
     display: flex;
     justify-content: flex-end;
     align-items: center;
+}
+
+#display {
+    width: 100%;
+    height: 98px;
+    outline: none;
+    border-radius: 8px;
+    border: none;
     font-size: 32px;
+    text-align: right;
 }
 
 .btn-container {
@@ -46,16 +55,19 @@ main>h1 {
    font-size: 22px;
    border-radius: 8px;
    outline: none;
+   cursor: pointer;
 }
 
 .btn:nth-child(4),
 .btn:nth-child(8),
 .btn:nth-child(12),
 .btn:nth-child(16),
-.btn:nth-child(20) {
+.btn:nth-child(20)
+{
     background-color: #ebb93a;
 }
 
-.btn:first-child {
+.btn:first-child,
+.btn[id="equal-btn"] {
     background-color: #bebebe;
 }
