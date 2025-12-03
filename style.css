@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    background-color: #98a8b8;
 }
 
 main {
@@ -70,4 +71,8 @@ main>h1 {
 .btn:first-child,
 .btn[id="equal-btn"] {
     background-color: #bebebe;
+}
+
+.btn:hover {
+    opacity: 0.8;
 }
